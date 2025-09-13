@@ -5,9 +5,7 @@ const net = require("net");
 
 // Uncomment this to pass the first stage
 const server = net.createServer((socket) => {
-  socket.on("connect", () => {
-    socket.write("HTTP/1.1 200 OK\r\n\r\n");
-  });
+  socket.write("HTTP/1.1 200 OK\r\n\r\n");
 
   socket.on("close", () => {
     socket.end();
